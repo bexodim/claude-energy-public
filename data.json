@@ -1,11 +1,11 @@
 {
-  "totalWh": 21268.844264,
-  "totalKwh": 21.268844264,
+  "totalWh": 21308.149812,
+  "totalKwh": 21.308149812,
   "totalSessions": 70,
-  "totalRequests": 2027,
-  "totalInputTokens": 4054,
-  "totalOutputTokens": 3413741,
-  "avgWhPerSession": 303.8406,
+  "totalRequests": 2035,
+  "totalInputTokens": 4070,
+  "totalOutputTokens": 3418897,
+  "avgWhPerSession": 304.4021,
   "activeDays": 33,
   "days": [
     "2026-10-15",
@@ -296,7 +296,7 @@
     118.601984,
     179.737337,
     24.405172,
-    285.896402
+    325.20195
   ],
   "dailyWh": [
     293.461531,
@@ -331,7 +331,7 @@
     1783.267837,
     46.621524,
     663.392846,
-    490.038911
+    529.344459
   ],
   "dailyCumulative": [
     293.461531,
@@ -366,7 +366,7 @@
     20068.790983,
     20115.412507,
     20778.805353,
-    21268.844264
+    21308.149812
   ],
   "dailySessions": [
     1,
@@ -436,7 +436,7 @@
     145,
     5,
     69,
-    35
+    43
   ],
   "dailyInput": [
     46,
@@ -471,7 +471,7 @@
     290,
     10,
     142,
-    70
+    86
   ],
   "dailyOutput": [
     82068,
@@ -506,7 +506,7 @@
     317877,
     10791,
     137828,
-    64588
+    69744
   ],
   "dailyCacheCreate": [
     121690,
@@ -541,7 +541,7 @@
     1585675,
     44034,
     517007,
-    306248
+    336552
   ],
   "dailyCacheRead": [
     1891869,
@@ -576,7 +576,7 @@
     9905483,
     102526,
     3621524,
-    5487269
+    5856401
   ],
   "models": [
     "<synthetic>",
@@ -586,7 +586,7 @@
   "modelWh": [
     0.0,
     2326.623741,
-    18942.220523
+    18981.526071
   ],
   "projects": [
     "bexodim",
@@ -600,10 +600,10 @@
     "biocirv-ops-documentation"
   ],
   "projectWh": [
-    10359.722146,
+    10373.859114,
     5148.959006,
     3214.918701,
-    1533.230162,
+    1558.398742,
     424.696884,
     393.16802,
     127.602971,
@@ -611,10 +611,10 @@
     31.491601
   ],
   "projectRequests": [
-    975,
+    978,
     505,
     274,
-    130,
+    135,
     51,
     49,
     33,
@@ -633,22 +633,22 @@
     1
   ],
   "comparisons": {
-    "Median AI chat query": 70896.1475,
-    "Google search": 70896.1475,
-    "Streaming 1 hr Netflix": 590.8012,
-    "Dishwasher cycle": 11.816,
-    "Refrigerator (per day)": 15.4122,
-    "Driving 1 mile (EV)": 70.8961,
-    "Driving to grocery store (5mi)": 3.2721
+    "Median AI chat query": 71027.166,
+    "Google search": 71027.166,
+    "Streaming 1 hr Netflix": 591.8931,
+    "Dishwasher cycle": 11.8379,
+    "Refrigerator (per day)": 15.4407,
+    "Driving 1 mile (EV)": 71.0272,
+    "Driving to grocery store (5mi)": 3.2782
   },
   "comparisonsPerSession": {
-    "Median AI chat query": 1012.8021,
-    "Google search": 1012.8021,
-    "Streaming 1 hr Netflix": 8.44,
-    "Dishwasher cycle": 0.1688,
-    "Refrigerator (per day)": 0.2202,
-    "Driving 1 mile (EV)": 1.0128,
-    "Driving to grocery store (5mi)": 0.0467
+    "Median AI chat query": 1014.6738,
+    "Google search": 1014.6738,
+    "Streaming 1 hr Netflix": 8.4556,
+    "Dishwasher cycle": 0.1691,
+    "Refrigerator (per day)": 0.2206,
+    "Driving 1 mile (EV)": 1.0147,
+    "Driving to grocery store (5mi)": 0.0468
   },
   "comparisonWh": {
     "Median AI chat query": 0.3,
@@ -663,20 +663,20 @@
     {
       "date": "2026-12-05",
       "project": "bexodim",
-      "duration_min": 0.0,
-      "energy_wh": 11.3,
-      "requests": 1,
+      "duration_min": 2.2,
+      "energy_wh": 25.43,
+      "requests": 4,
       "equiv_label": "Streaming 1 hr Netflix",
-      "equiv_ratio": 0.3138
+      "equiv_ratio": 0.7065
     },
     {
       "date": "2026-12-05",
       "project": "ps",
-      "duration_min": 5.4,
-      "energy_wh": 18.94,
-      "requests": 3,
+      "duration_min": 8.4,
+      "energy_wh": 44.11,
+      "requests": 8,
       "equiv_label": "Streaming 1 hr Netflix",
-      "equiv_ratio": 0.5262
+      "equiv_ratio": 1.2253
     },
     {
       "date": "2026-12-04",
@@ -712,5 +712,5 @@
     "cache_create": 490,
     "cache_read": 39
   },
-  "generatedAt": "2026-12-04 22:43:17"
+  "generatedAt": "2026-12-04 22:45:57"
 }
