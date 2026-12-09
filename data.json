@@ -1,11 +1,11 @@
 {
-  "totalWh": 24659.332426,
-  "totalKwh": 24.659332426,
+  "totalWh": 24702.577746,
+  "totalKwh": 24.702577746,
   "totalSessions": 70,
-  "totalRequests": 2303,
-  "totalInputTokens": 4864,
-  "totalOutputTokens": 3663939,
-  "avgWhPerSession": 352.2762,
+  "totalRequests": 2304,
+  "totalInputTokens": 4866,
+  "totalOutputTokens": 3664446,
+  "avgWhPerSession": 352.894,
   "activeDays": 31,
   "days": [
     "2026-10-15",
@@ -288,7 +288,7 @@
     11.593943,
     59.300672,
     25.303753,
-    14.887788
+    58.133108
   ],
   "dailyWh": [
     293.461531,
@@ -321,7 +321,7 @@
     6080.941086,
     829.766166,
     362.170468,
-    40.191541
+    83.436861
   ],
   "dailyCumulative": [
     293.461531,
@@ -354,7 +354,7 @@
     23427.204251,
     24256.970417,
     24619.140885,
-    24659.332426
+    24702.577746
   ],
   "dailySessions": [
     1,
@@ -387,7 +387,7 @@
     7,
     6,
     4,
-    2
+    3
   ],
   "dailyRequests": [
     23,
@@ -420,7 +420,7 @@
     504,
     103,
     52,
-    10
+    11
   ],
   "dailyInput": [
     46,
@@ -453,7 +453,7 @@
     1084,
     312,
     172,
-    26
+    28
   ],
   "dailyOutput": [
     82068,
@@ -486,7 +486,7 @@
     717333,
     134399,
     38874,
-    3148
+    3655
   ],
   "dailyCacheCreate": [
     121690,
@@ -519,7 +519,7 @@
     2251155,
     524457,
     258028,
-    42445
+    127182
   ],
   "dailyCacheRead": [
     1891869,
@@ -552,7 +552,7 @@
     91760334,
     7963654,
     4099112,
-    339609
+    358449
   ],
   "models": [
     "<synthetic>",
@@ -566,7 +566,7 @@
     479.580861,
     2163.484334,
     17521.670888,
-    4494.596343
+    4537.841663
   ],
   "projects": [
     "bexodim",
@@ -581,7 +581,7 @@
   "projectWh": [
     10990.010703,
     3747.173651,
-    3565.154236,
+    3608.399556,
     3317.577362,
     2644.15268,
     236.169222,
@@ -591,7 +591,7 @@
   "projectRequests": [
     1041,
     275,
-    338,
+    339,
     337,
     249,
     26,
@@ -609,22 +609,22 @@
     1
   ],
   "comparisons": {
-    "Median AI chat query": 82197.7748,
-    "Google search": 82197.7748,
-    "Streaming 1 hr Netflix": 684.9815,
-    "Dishwasher cycle": 13.6996,
-    "Refrigerator (per day)": 17.8691,
-    "Driving 1 mile (EV)": 82.1978,
-    "Driving to grocery store (5mi)": 3.7937
+    "Median AI chat query": 82341.9258,
+    "Google search": 82341.9258,
+    "Streaming 1 hr Netflix": 686.1827,
+    "Dishwasher cycle": 13.7237,
+    "Refrigerator (per day)": 17.9004,
+    "Driving 1 mile (EV)": 82.3419,
+    "Driving to grocery store (5mi)": 3.8004
   },
   "comparisonsPerSession": {
-    "Median AI chat query": 1174.2539,
-    "Google search": 1174.2539,
-    "Streaming 1 hr Netflix": 9.7854,
-    "Dishwasher cycle": 0.1957,
-    "Refrigerator (per day)": 0.2553,
-    "Driving 1 mile (EV)": 1.1743,
-    "Driving to grocery store (5mi)": 0.0542
+    "Median AI chat query": 1176.3132,
+    "Google search": 1176.3132,
+    "Streaming 1 hr Netflix": 9.8026,
+    "Dishwasher cycle": 0.1961,
+    "Refrigerator (per day)": 0.2557,
+    "Driving 1 mile (EV)": 1.1763,
+    "Driving to grocery store (5mi)": 0.0543
   },
   "comparisonWh": {
     "Median AI chat query": 0.3,
@@ -636,6 +636,15 @@
     "Driving to grocery store (5mi)": 6500
   },
   "last5Sessions": [
+    {
+      "date": "2026-12-07",
+      "project": "biocirv",
+      "duration_min": 2976.4,
+      "energy_wh": 264.3,
+      "requests": 24,
+      "equiv_label": "Driving 1 mile (EV)",
+      "equiv_ratio": 0.881
+    },
     {
       "date": "2026-12-09",
       "project": "gen-convo",
@@ -671,15 +680,6 @@
       "requests": 2,
       "equiv_label": "Streaming 1 hr Netflix",
       "equiv_ratio": 0.3221
-    },
-    {
-      "date": "2026-12-08",
-      "project": "bexodim",
-      "duration_min": 40.5,
-      "energy_wh": 75.01,
-      "requests": 15,
-      "equiv_label": "Driving 1 mile (EV)",
-      "equiv_ratio": 0.25
     }
   ],
   "rates": {
@@ -688,5 +688,5 @@
     "cache_create": 490,
     "cache_read": 39
   },
-  "generatedAt": "2026-12-09 13:27:55"
+  "generatedAt": "2026-12-09 13:28:13"
 }
