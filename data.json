@@ -1,11 +1,11 @@
 {
-  "totalWh": 27885.561742,
-  "totalKwh": 27.885561742,
+  "totalWh": 27936.473379,
+  "totalKwh": 27.936473379,
   "totalSessions": 74,
-  "totalRequests": 2698,
-  "totalInputTokens": 5892,
-  "totalOutputTokens": 3829211,
-  "avgWhPerSession": 376.8319,
+  "totalRequests": 2700,
+  "totalInputTokens": 5896,
+  "totalOutputTokens": 3829737,
+  "avgWhPerSession": 377.5199,
   "activeDays": 33,
   "days": [
     "2026-10-15",
@@ -298,7 +298,7 @@
     191.935278,
     351.781794,
     554.038752,
-    122.709154
+    173.620791
   ],
   "dailyWh": [
     293.461531,
@@ -333,7 +333,7 @@
     33.990302,
     2952.16019,
     1097.755824,
-    122.709154
+    173.620791
   ],
   "dailyCumulative": [
     293.461531,
@@ -368,7 +368,7 @@
     23712.936574,
     26665.096764,
     27762.852588,
-    27885.561742
+    27936.473379
   ],
   "dailySessions": [
     1,
@@ -403,7 +403,7 @@
     1,
     5,
     4,
-    2
+    3
   ],
   "dailyRequests": [
     23,
@@ -438,7 +438,7 @@
     8,
     323,
     98,
-    20
+    22
   ],
   "dailyInput": [
     46,
@@ -473,7 +473,7 @@
     20,
     768,
     264,
-    60
+    64
   ],
   "dailyOutput": [
     82068,
@@ -508,7 +508,7 @@
     4195,
     294779,
     73230,
-    7699
+    8225
   ],
   "dailyCacheCreate": [
     121690,
@@ -543,7 +543,7 @@
     27545,
     1008269,
     568023,
-    12793
+    104655
   ],
   "dailyCacheRead": [
     1891869,
@@ -578,7 +578,7 @@
     315518,
     48281790,
     17346746,
-    2600106
+    2725029
   ],
   "models": [
     "<synthetic>",
@@ -592,7 +592,7 @@
     534.643053,
     2237.848453,
     16196.192257,
-    8916.877979
+    8967.789616
   ],
   "projects": [
     "bexodim",
@@ -609,7 +609,7 @@
     10211.732389,
     7009.396503,
     3754.746438,
-    3689.212277,
+    3740.123914,
     2872.911014,
     154.478247,
     127.602971,
@@ -620,7 +620,7 @@
     999,
     568,
     352,
-    421,
+    423,
     293,
     20,
     33,
@@ -639,22 +639,22 @@
     1
   ],
   "comparisons": {
-    "Median AI chat query": 92951.8725,
-    "Google search": 92951.8725,
-    "Streaming 1 hr Netflix": 774.5989,
-    "Dishwasher cycle": 15.492,
-    "Refrigerator (per day)": 20.2069,
-    "Driving 1 mile (EV)": 92.9519,
-    "Driving to grocery store (5mi)": 4.2901
+    "Median AI chat query": 93121.5779,
+    "Google search": 93121.5779,
+    "Streaming 1 hr Netflix": 776.0131,
+    "Dishwasher cycle": 15.5203,
+    "Refrigerator (per day)": 20.2438,
+    "Driving 1 mile (EV)": 93.1216,
+    "Driving to grocery store (5mi)": 4.2979
   },
   "comparisonsPerSession": {
-    "Median AI chat query": 1256.1064,
-    "Google search": 1256.1064,
-    "Streaming 1 hr Netflix": 10.4676,
-    "Dishwasher cycle": 0.2094,
-    "Refrigerator (per day)": 0.2731,
-    "Driving 1 mile (EV)": 1.2561,
-    "Driving to grocery store (5mi)": 0.058
+    "Median AI chat query": 1258.3997,
+    "Google search": 1258.3997,
+    "Streaming 1 hr Netflix": 10.4867,
+    "Dishwasher cycle": 0.2097,
+    "Refrigerator (per day)": 0.2736,
+    "Driving 1 mile (EV)": 1.2584,
+    "Driving to grocery store (5mi)": 0.0581
   },
   "comparisonWh": {
     "Median AI chat query": 0.3,
@@ -666,6 +666,15 @@
     "Driving to grocery store (5mi)": 6500
   },
   "last5Sessions": [
+    {
+      "date": "2026-12-11",
+      "project": "gen-convo",
+      "duration_min": 2748.6,
+      "energy_wh": 318.96,
+      "requests": 53,
+      "equiv_label": "Driving 1 mile (EV)",
+      "equiv_ratio": 1.0632
+    },
     {
       "date": "2026-12-07",
       "project": "bexodim",
@@ -701,15 +710,6 @@
       "requests": 44,
       "equiv_label": "Driving 1 mile (EV)",
       "equiv_ratio": 0.7625
-    },
-    {
-      "date": "2026-12-11",
-      "project": "ai-trans",
-      "duration_min": 5.6,
-      "energy_wh": 23.0,
-      "requests": 6,
-      "equiv_label": "Streaming 1 hr Netflix",
-      "equiv_ratio": 0.6388
     }
   ],
   "rates": {
@@ -718,5 +718,5 @@
     "cache_create": 490,
     "cache_read": 39
   },
-  "generatedAt": "2026-12-12 19:07:57"
+  "generatedAt": "2026-12-12 19:09:01"
 }
