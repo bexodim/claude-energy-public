@@ -1,11 +1,11 @@
 {
-  "totalWh": 40445.85053,
-  "totalKwh": 40.44585053,
-  "totalSessions": 78,
-  "totalRequests": 3796,
-  "totalInputTokens": 8952,
-  "totalOutputTokens": 4674715,
-  "avgWhPerSession": 518.5365,
+  "totalWh": 41044.663899,
+  "totalKwh": 41.044663899,
+  "totalSessions": 80,
+  "totalRequests": 3853,
+  "totalInputTokens": 9144,
+  "totalOutputTokens": 4716878,
+  "avgWhPerSession": 513.0583,
   "activeDays": 28,
   "days": [
     "2026-11-08",
@@ -173,7 +173,9 @@
     "2026-12-15T04",
     "2026-12-15T05",
     "2026-12-15T06",
-    "2026-12-15T16"
+    "2026-12-15T16",
+    "2026-12-15T17",
+    "2026-12-15T18"
   ],
   "hourlyWh": [
     100.097399,
@@ -311,7 +313,9 @@
     354.416132,
     598.769093,
     63.832962,
-    12.596129
+    162.700495,
+    335.310312,
+    113.398691
   ],
   "dailyWh": [
     254.981738,
@@ -341,7 +345,7 @@
     1097.755824,
     7699.887334,
     5344.113647,
-    1657.419722
+    2256.233091
   ],
   "dailyCumulative": [
     254.981738,
@@ -371,7 +375,7 @@
     25744.429827,
     33444.317161,
     38788.430808,
-    40445.85053
+    41044.663899
   ],
   "dailySessions": [
     1,
@@ -401,7 +405,7 @@
     4,
     6,
     8,
-    4
+    6
   ],
   "dailyRequests": [
     30,
@@ -431,7 +435,7 @@
     98,
     604,
     493,
-    150
+    207
   ],
   "dailyInput": [
     60,
@@ -461,7 +465,7 @@
     264,
     1562,
     1378,
-    434
+    626
   ],
   "dailyOutput": [
     51508,
@@ -491,7 +495,7 @@
     73230,
     597938,
     395484,
-    197922
+    240085
   ],
   "dailyCacheCreate": [
     161519,
@@ -521,7 +525,7 @@
     568023,
     2856829,
     2146163,
-    690434
+    1020693
   ],
   "dailyCacheRead": [
     1932652,
@@ -551,7 +555,7 @@
     17346746,
     131626996,
     90275963,
-    23922818
+    33017529
   ],
   "models": [
     "<synthetic>",
@@ -565,7 +569,7 @@
     534.643053,
     2485.852419,
     14177.769496,
-    23247.585562
+    23846.398931
   ],
   "projects": [
     "health-journal",
@@ -580,10 +584,10 @@
   ],
   "projectWh": [
     16958.525275,
-    11150.848833,
-    5948.236679,
+    11650.704646,
+    5978.035145,
     3333.228097,
-    2707.448525,
+    2776.607615,
     154.478247,
     127.602971,
     33.990302,
@@ -591,10 +595,10 @@
   ],
   "projectRequests": [
     1333,
-    1133,
-    524,
+    1173,
+    528,
     424,
-    317,
+    330,
     20,
     33,
     8,
@@ -603,31 +607,31 @@
   "projectSessions": [
     4,
     20,
-    5,
+    6,
     23,
-    20,
+    21,
     2,
     2,
     1,
     1
   ],
   "comparisons": {
-    "Median AI chat query": 134819.5018,
-    "Google search": 134819.5018,
-    "Streaming 1 hr Netflix": 1123.4958,
-    "Dishwasher cycle": 22.4699,
-    "Refrigerator (per day)": 29.3086,
-    "Driving 1 mile (EV)": 134.8195,
-    "Driving to grocery store (5mi)": 6.2224
+    "Median AI chat query": 136815.5463,
+    "Google search": 136815.5463,
+    "Streaming 1 hr Netflix": 1140.1296,
+    "Dishwasher cycle": 22.8026,
+    "Refrigerator (per day)": 29.7425,
+    "Driving 1 mile (EV)": 136.8155,
+    "Driving to grocery store (5mi)": 6.3146
   },
   "comparisonsPerSession": {
-    "Median AI chat query": 1728.4552,
-    "Google search": 1728.4552,
-    "Streaming 1 hr Netflix": 14.4038,
-    "Dishwasher cycle": 0.2881,
-    "Refrigerator (per day)": 0.3758,
-    "Driving 1 mile (EV)": 1.7285,
-    "Driving to grocery store (5mi)": 0.0798
+    "Median AI chat query": 1710.1943,
+    "Google search": 1710.1943,
+    "Streaming 1 hr Netflix": 14.2516,
+    "Dishwasher cycle": 0.285,
+    "Refrigerator (per day)": 0.3718,
+    "Driving 1 mile (EV)": 1.7102,
+    "Driving to grocery store (5mi)": 0.0789
   },
   "comparisonWh": {
     "Median AI chat query": 0.3,
@@ -639,6 +643,33 @@
     "Driving to grocery store (5mi)": 6500
   },
   "last5Sessions": [
+    {
+      "date": "2026-12-15",
+      "project": "biocirv",
+      "duration_min": 3.9,
+      "energy_wh": 69.16,
+      "requests": 13,
+      "equiv_label": "Driving 1 mile (EV)",
+      "equiv_ratio": 0.2305
+    },
+    {
+      "date": "2026-12-14",
+      "project": "bexodim",
+      "duration_min": 1123.3,
+      "energy_wh": 1062.86,
+      "requests": 100,
+      "equiv_label": "Refrigerator (per day)",
+      "equiv_ratio": 0.7702
+    },
+    {
+      "date": "2026-12-15",
+      "project": "ps",
+      "duration_min": 1.3,
+      "energy_wh": 29.8,
+      "requests": 4,
+      "equiv_label": "Streaming 1 hr Netflix",
+      "equiv_ratio": 0.8277
+    },
     {
       "date": "2026-12-15",
       "project": "biocirv",
@@ -656,33 +687,6 @@
       "requests": 111,
       "equiv_label": "Refrigerator (per day)",
       "equiv_ratio": 0.9875
-    },
-    {
-      "date": "2026-12-15",
-      "project": "gen-convo",
-      "duration_min": 271.5,
-      "energy_wh": 91.0,
-      "requests": 14,
-      "equiv_label": "Driving 1 mile (EV)",
-      "equiv_ratio": 0.3033
-    },
-    {
-      "date": "2026-12-14",
-      "project": "bexodim",
-      "duration_min": 48.7,
-      "energy_wh": 563.0,
-      "requests": 60,
-      "equiv_label": "Refrigerator (per day)",
-      "equiv_ratio": 0.408
-    },
-    {
-      "date": "2026-12-14",
-      "project": "bexodim",
-      "duration_min": 416.5,
-      "energy_wh": 376.11,
-      "requests": 74,
-      "equiv_label": "Driving 1 mile (EV)",
-      "equiv_ratio": 1.2537
     }
   ],
   "rates": {
@@ -691,5 +695,5 @@
     "cache_create": 490,
     "cache_read": 39
   },
-  "generatedAt": "2026-12-15 11:41:19"
+  "generatedAt": "2026-12-15 13:39:30"
 }
