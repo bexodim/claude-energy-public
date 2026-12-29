@@ -1,11 +1,11 @@
 {
-  "totalWh": 42698.415923,
-  "totalKwh": 42.698415923,
+  "totalWh": 42769.422572,
+  "totalKwh": 42.769422572,
   "totalSessions": 72,
-  "totalRequests": 4038,
-  "totalInputTokens": 10564,
-  "totalOutputTokens": 4442006,
-  "avgWhPerSession": 593.0336,
+  "totalRequests": 4039,
+  "totalInputTokens": 10566,
+  "totalOutputTokens": 4442584,
+  "avgWhPerSession": 594.0198,
   "activeDays": 25,
   "days": [
     "2026-11-24",
@@ -171,7 +171,8 @@
     "2026-12-24T16",
     "2026-12-24T17",
     "2026-12-29T03",
-    "2026-12-29T04"
+    "2026-12-29T04",
+    "2026-12-29T06"
   ],
   "hourlyWh": [
     107.145685,
@@ -310,7 +311,8 @@
     47.360435,
     19.803015,
     240.908537,
-    84.491213
+    84.491213,
+    71.006649
   ],
   "dailyWh": [
     1628.684928,
@@ -337,7 +339,7 @@
     48.81299,
     16.124657,
     121.65186,
-    325.39975
+    396.406399
   ],
   "dailyCumulative": [
     1628.684928,
@@ -364,7 +366,7 @@
     42235.239656,
     42251.364313,
     42373.016173,
-    42698.415923
+    42769.422572
   ],
   "dailySessions": [
     3,
@@ -418,7 +420,7 @@
     12,
     2,
     12,
-    48
+    49
   ],
   "dailyInput": [
     300,
@@ -445,7 +447,7 @@
     44,
     4,
     42,
-    142
+    144
   ],
   "dailyOutput": [
     203728,
@@ -472,7 +474,7 @@
     6635,
     337,
     8497,
-    30966
+    31544
   ],
   "dailyCacheCreate": [
     662805,
@@ -499,7 +501,7 @@
     32411,
     26789,
     142404,
-    164164
+    305419
   ],
   "dailyCacheRead": [
     23244202,
@@ -526,7 +528,7 @@
     512210,
     59983,
     904830,
-    4731290
+    4748311
   ],
   "models": [
     "<synthetic>",
@@ -542,7 +544,7 @@
     2841.070418,
     5354.754415,
     33484.294264,
-    483.653773
+    554.660422
   ],
   "projects": [
     "health-journal",
@@ -565,7 +567,7 @@
     2733.669447,
     1878.435324,
     862.712993,
-    448.401042,
+    519.407691,
     397.566745,
     127.602971,
     58.593723,
@@ -579,7 +581,7 @@
     363,
     283,
     61,
-    79,
+    80,
     79,
     33,
     10,
@@ -601,22 +603,22 @@
     1
   ],
   "comparisons": {
-    "Median AI chat query": 142328.0531,
-    "Google search": 142328.0531,
-    "Streaming 1 hr Netflix": 1186.0671,
-    "Dishwasher cycle": 23.7213,
-    "Refrigerator (per day)": 30.9409,
-    "Driving 1 mile (EV)": 142.3281,
-    "Driving to grocery store (5mi)": 6.569
+    "Median AI chat query": 142564.7419,
+    "Google search": 142564.7419,
+    "Streaming 1 hr Netflix": 1188.0395,
+    "Dishwasher cycle": 23.7608,
+    "Refrigerator (per day)": 30.9923,
+    "Driving 1 mile (EV)": 142.5647,
+    "Driving to grocery store (5mi)": 6.5799
   },
   "comparisonsPerSession": {
-    "Median AI chat query": 1976.7785,
-    "Google search": 1976.7785,
-    "Streaming 1 hr Netflix": 16.4732,
-    "Dishwasher cycle": 0.3295,
-    "Refrigerator (per day)": 0.4297,
-    "Driving 1 mile (EV)": 1.9768,
-    "Driving to grocery store (5mi)": 0.0912
+    "Median AI chat query": 1980.0659,
+    "Google search": 1980.0659,
+    "Streaming 1 hr Netflix": 16.5005,
+    "Dishwasher cycle": 0.33,
+    "Refrigerator (per day)": 0.4304,
+    "Driving 1 mile (EV)": 1.9801,
+    "Driving to grocery store (5mi)": 0.0914
   },
   "comparisonWh": {
     "Median AI chat query": 0.3,
@@ -631,20 +633,20 @@
     {
       "date": "2026-12-29",
       "project": "resto-ring",
+      "duration_min": 186.0,
+      "energy_wh": 374.94,
+      "requests": 46,
+      "equiv_label": "Driving 1 mile (EV)",
+      "equiv_ratio": 1.2498
+    },
+    {
+      "date": "2026-12-29",
+      "project": "resto-ring",
       "duration_min": 2.2,
       "energy_wh": 21.47,
       "requests": 3,
       "equiv_label": "Streaming 1 hr Netflix",
       "equiv_ratio": 0.5964
-    },
-    {
-      "date": "2026-12-29",
-      "project": "resto-ring",
-      "duration_min": 57.4,
-      "energy_wh": 303.93,
-      "requests": 45,
-      "equiv_label": "Driving 1 mile (EV)",
-      "equiv_ratio": 1.0131
     },
     {
       "date": "2026-12-15",
@@ -680,5 +682,5 @@
     "cache_create": 490,
     "cache_read": 39
   },
-  "generatedAt": "2026-12-29 01:14:54"
+  "generatedAt": "2026-12-29 01:14:59"
 }
